@@ -43,6 +43,7 @@ const columns = [
       { label: 'Help Center', to: '/faqs' },
       { label: 'Terms', to: '/terms-and-conditions' },
       { label: 'Privacy Policy', to: '/privacy-policy' },
+      { label: 'Cancellation Policy', to: '/cancellation-policy' },
     ],
   },
 ] as const;
