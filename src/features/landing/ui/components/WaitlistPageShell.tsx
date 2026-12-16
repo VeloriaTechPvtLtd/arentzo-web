@@ -43,6 +43,7 @@ export const WAITLIST_MARKETING_PATHS = [
   '/contact-us',
   '/privacy-policy',
   '/terms-and-conditions',
+  '/cancellation-policy',
   '/faqs',
   '/partner',
   '/franchise',

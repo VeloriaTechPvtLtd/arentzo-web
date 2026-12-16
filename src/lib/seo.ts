@@ -29,6 +29,7 @@ export const PUBLIC_SEO_PATHS = [
   { path: '/contact-us', priority: 0.8, changeFrequency: 'monthly' as const },
   { path: '/privacy-policy', priority: 0.5, changeFrequency: 'yearly' as const },
   { path: '/terms-and-conditions', priority: 0.5, changeFrequency: 'yearly' as const },
+  { path: '/cancellation-policy', priority: 0.5, changeFrequency: 'yearly' as const },
   { path: '/faqs', priority: 0.7, changeFrequency: 'monthly' as const },
   { path: '/partner', priority: 0.7, changeFrequency: 'monthly' as const },
   { path: '/franchise', priority: 0.7, changeFrequency: 'monthly' as const },
@@ -159,6 +160,12 @@ export const PAGE_SEO = {
     description:
       'Review the terms and conditions that govern your use of the Arentzo rental marketplace.',
     path: '/terms-and-conditions',
+  },
+  cancellation: {
+    title: 'Cancellation Policy',
+    description:
+      'Learn how booking cancellations and refunds work on Arentzo, including the 48-hour pick-up window.',
+    path: '/cancellation-policy',
   },
   faqs: {
     title: 'FAQs',

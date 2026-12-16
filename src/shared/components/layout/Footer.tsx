@@ -27,6 +27,7 @@ const usefulLinks = [
         { label: 'Careers', href: '/careers' },
         { label: 'Privacy', href: '/privacy-policy' },
         { label: 'Terms', href: '/terms-and-conditions' },
+        { label: 'Cancellation', href: '/cancellation-policy' },
     ],
 ];
 
